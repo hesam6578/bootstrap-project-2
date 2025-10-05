@@ -1,0 +1,14 @@
+*{
+    margin: 0px;
+}
+#header-paragraphs{
+    position: relative;
+}
+#header-butten{
+    border: none;
+}
+#header-lorems{
+    position: absolute;
+    top: 30px;
+    left: 20px;
+}
